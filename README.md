@@ -1,3 +1,10 @@
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/siphon-http-reversed.png">
+    <img src="assets/siphon-http.png" alt="SIPhon /http" width="640">
+  </picture>
+</p>
+
 # siphon-http
 
 An **HTTP/HTTPS addon for [siphon](https://github.com/siphon-project/siphon-sip)**.
